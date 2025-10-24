@@ -2,7 +2,6 @@
 # ------------------------------------------------------------------
 # deploy.sh - Automated Deployment Script for Dockerized Application
 # Author: Oyemike Chukuneku
-# Version: 1.0
 # Description:
 #   Automates cloning a git repo, connecting to a remote Linux server,
 #   installing Docker + Nginx, deploying a containerized app, and
